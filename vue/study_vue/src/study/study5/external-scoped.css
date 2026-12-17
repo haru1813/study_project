@@ -1,0 +1,4 @@
+/* 외부 스타일 2: <style src="..." scoped> 로 불러오면 이 컴포넌트에만 적용된다 */
+.external-scoped {
+    color: purple;
+}

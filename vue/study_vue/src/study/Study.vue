@@ -1,5 +1,13 @@
 <script setup lang="ts"></script>
 <template>
     <RouterLink to="/study1" class="link">스터디 1</RouterLink>
+    <br/>
+    <RouterLink to="/study2" class="link">스터디 2</RouterLink>
+    <br/>
+    <RouterLink to="/study3" class="link">스터디 3</RouterLink>
+    <br/>
+    <RouterLink to="/study4" class="link">스터디 4</RouterLink>
+    <br/>
+    <RouterLink to="/study5" class="link">스터디 5</RouterLink>
 </template>
 <style scoped></style>
