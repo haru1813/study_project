@@ -1,0 +1,45 @@
+# study_project
+
+프론트엔드·백엔드 기술을 단원별로 다시 정리하며 공부하는 저장소입니다.
+각 단원은 개념이 잘 보이도록 최소한의 코드로 작성했습니다.
+
+## 구성
+
+```
+study_project
+└─ vue
+   ├─ study_vue      단원별 예제 (옵션 API / 컴포지션 API 두 버전)
+   └─ practice_vue   직접 따라 쳐 보는 연습용 프로젝트
+```
+
+## study_vue 단원
+
+| 단원 | 주제 | 내용 |
+|---|---|---|
+| study1 | 데이터 보간과 디렉티브 | `{{ }}`, `v-html`, `v-text`, `v-pre`, `v-bind`, `v-if`, `v-show`, `v-cloak`, `v-for` |
+| study2 | 이벤트 | `v-on`(`@`), 메서드 연결, 인자 전달, 이벤트 객체, `.prevent` `.stop` `.once` `.enter` |
+| study3 | 폼 입력 바인딩 | `v-model` (input, textarea, checkbox, radio, select), `.trim` `.number` `.lazy` |
+| study4 | 계산된 속성과 감시자 | `computed`(캐싱), `watch`(`deep`, `immediate`) |
+| study5 | 스타일 적용 | 인라인, `<style>` / `<style scoped>`, 외부 CSS, `:class`, `:style`, CSS `v-bind()` |
+
+각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
+
+- `Options_Default.vue` : 옵션 API (`data`, `methods`, `computed`, `watch`)
+- `Composition_Default.vue` : 컴포지션 API (`<script setup>`, `ref`, `computed`, `watch`)
+
+## 기술 스택
+
+- Vue 3, TypeScript, Vite
+- Vue Router, Pinia
+
+## 실행 방법
+
+Node.js 22.18 이상 또는 24.12 이상이 필요합니다.
+
+```bash
+cd vue/study_vue
+npm install
+npm run dev
+```
+
+브라우저에서 `http://localhost:5173` 에 접속하면 단원 목록이 나옵니다.
