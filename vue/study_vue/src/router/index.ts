@@ -43,6 +43,35 @@ const router = createRouter({
       path: '/study9',
       component: () => import('../study/study9/Study9.vue'),
     },
+    {
+      path: '/study10',
+      component: () => import('../study/study10/Study10.vue'),
+      // 중첩 라우트: 부모 화면 안의 <RouterView />에 그려진다
+      children: [
+        {
+          path: 'options', // 앞에 / 없음 → /study10/options
+          component: () => import('../study/study10/Options_Default.vue'),
+          children: [
+            {
+              path: 'user/:id', // :id = 경로 파라미터
+              name: 'options-user',
+              component: () => import('../study/study10/Options_User.vue'),
+            },
+          ],
+        },
+        {
+          path: 'composition',
+          component: () => import('../study/study10/Composition_Default.vue'),
+          children: [
+            {
+              path: 'user/:id',
+              name: 'composition-user',
+              component: () => import('../study/study10/Composition_User.vue'),
+            },
+          ],
+        },
+      ],
+    },
   ],
 })
 
