@@ -21,6 +21,10 @@ study_project
 | study3 | 폼 입력 바인딩 | `v-model` (input, textarea, checkbox, radio, select), `.trim` `.number` `.lazy` |
 | study4 | 계산된 속성과 감시자 | `computed`(캐싱), `watch`(`deep`, `immediate`) |
 | study5 | 스타일 적용 | 인라인, `<style>` / `<style scoped>`, 외부 CSS, `:class`, `:style`, CSS `v-bind()` |
+| study6 | 라이프사이클과 템플릿 ref | `mounted`, `beforeUnmount`, `updated`, `$refs`(focus, scroll, 크기 재기), `$nextTick` |
+| study7 | props와 emit | 부모 → 자식(`props`, 기본값, 단방향), 자식 → 부모(`emit`) |
+| study8 | 컴포넌트 간 접근 | `provide` / `inject`, `ref` + `defineExpose`(부모 → 자식), `$parent`(자식 → 부모, 비권장) |
+| study9 | 슬롯 | 기본 슬롯, 슬롯 기본값, 이름 있는 슬롯(`#이름`), 범위 슬롯 |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 
