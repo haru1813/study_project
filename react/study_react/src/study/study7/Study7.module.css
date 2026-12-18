@@ -1,0 +1,12 @@
+.card {
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  margin: 4px 0;
+  width: fit-content;
+}
+
+.controlCard {
+  border: 1px dashed #999;
+  padding: 4px 8px;
+  width: fit-content;
+}

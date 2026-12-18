@@ -49,6 +49,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 | study4 | 계산된 값과 감시 | 변수 계산 / `useMemo`(캐싱), `useEffect` + 의존성 배열, 이벤트에서 처리 우선, 불변성(새 객체 교체), 클래스형 getter / `componentDidMount` / `componentDidUpdate` |
 | study5 | 스타일 적용 | `style` 객체(camelCase, 숫자 px), 일반 CSS import(전역), CSS Modules(`.module.css`), CSS 변수(`--text-color`), 조건부 `className` 조합 |
 | study6 | 라이프사이클과 ref | `useEffect`(`[]`, 정리 함수, 의존성 없음), `useRef`, StrictMode 두 번 실행, 클래스형 `componentDidMount` / `componentWillUnmount` / `createRef`, `setState` 콜백 |
+| study7 | props와 콜백 props | props(구조분해 기본값, `defaultProps`, `{...user}`), 자식 → 부모는 함수를 props로 (`onIncrease`) |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 
