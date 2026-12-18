@@ -47,6 +47,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 | study2 | 이벤트 | `onClick`(camelCase), 함수 연결, 인자 전달(화살표 함수), 이벤트 객체, `preventDefault` / `stopPropagation` 직접 호출, `event.key`, 클래스형 메서드와 `this` |
 | study3 | 폼 입력 (제어 컴포넌트) | `value` + `onChange` (input, textarea, checkbox, radio, select), 체크박스 배열, `trim` / `Number` 직접 처리, `onBlur` + `defaultValue`(비제어) |
 | study4 | 계산된 값과 감시 | 변수 계산 / `useMemo`(캐싱), `useEffect` + 의존성 배열, 이벤트에서 처리 우선, 불변성(새 객체 교체), 클래스형 getter / `componentDidMount` / `componentDidUpdate` |
+| study5 | 스타일 적용 | `style` 객체(camelCase, 숫자 px), 일반 CSS import(전역), CSS Modules(`.module.css`), CSS 변수(`--text-color`), 조건부 `className` 조합 |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 

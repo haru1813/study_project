@@ -1,0 +1,18 @@
+/* CSS Modules: 파일 이름이 .module.css 면 클래스 이름이 이 파일 전용으로 바뀐다 (Vue의 scoped) */
+.scopedText {
+  background: #e6ffe6;
+}
+
+/* CSS 변수: style 속성으로 넘긴 --text-color 값을 쓴다 (Vue의 v-bind()) */
+.bindText {
+  color: var(--text-color);
+}
+
+.active {
+  font-weight: bold;
+  color: blue;
+}
+
+.error {
+  border: 1px solid red;
+}
