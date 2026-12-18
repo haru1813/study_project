@@ -45,6 +45,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 |---|---|---|
 | study1 | JSX | `{ }` 보간, `dangerouslySetInnerHTML`, `className`, `&&` / 삼항 조건부 렌더링, `style`로 숨기기, `map` + `key`, Fragment |
 | study2 | 이벤트 | `onClick`(camelCase), 함수 연결, 인자 전달(화살표 함수), 이벤트 객체, `preventDefault` / `stopPropagation` 직접 호출, `event.key`, 클래스형 메서드와 `this` |
+| study3 | 폼 입력 (제어 컴포넌트) | `value` + `onChange` (input, textarea, checkbox, radio, select), 체크박스 배열, `trim` / `Number` 직접 처리, `onBlur` + `defaultValue`(비제어) |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 

@@ -2,6 +2,7 @@ import { Route, Routes } from 'react-router'
 import Study from './study/Study'
 import Study1 from './study/study1/Study1'
 import Study2 from './study/study2/Study2'
+import Study3 from './study/study3/Study3'
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <Route path="/" element={<Study />} />
       <Route path="/study1" element={<Study1 />} />
       <Route path="/study2" element={<Study2 />} />
+      <Route path="/study3" element={<Study3 />} />
     </Routes>
   )
 }
