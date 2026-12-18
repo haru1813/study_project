@@ -14,6 +14,12 @@ import Study10Class from './study/study10/Class_Default'
 import Study10ClassUser from './study/study10/Class_User'
 import Study10Function from './study/study10/Function_Default'
 import Study10FunctionUser from './study/study10/Function_User'
+import Study11 from './study/study11/Function_Default'
+import Study11List from './study/study11/Function_List'
+import Study11MyPage from './study/study11/Function_MyPage'
+import Study11Item from './study/study11/Function_Item'
+import RequireAuth from './study/study11/RequireAuth'
+import NotFound from './study/study11/NotFound'
 
 function App() {
   return (
@@ -39,4 +45,23 @@ function App() {
           <Route path="user/:id" element={<Study10FunctionUser />} />
         </Route>
       </Route>
-)
+      <Route path="/study11" element={<Study11 />}>
+        <Route path="list" element={<Study11List />} />
+        {/* 가드: 막고 싶은 화면을 RequireAuth로 감싼다 (meta + beforeEach 대신) */}
+        <Route
+          path="mypage"
+          element={
+            <RequireAuth>
+              <Study11MyPage />
+            </RequireAuth>
+          }
+        />
+        <Route path="item/:id" element={<Study11Item />} />
+      </Route>
+      {/* 404: * 는 아무것도 안 맞을 때 (순서와 상관없이 가장 마지막에 고려된다) */}
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  )
+}
+
+export default App

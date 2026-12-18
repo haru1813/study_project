@@ -53,11 +53,14 @@ study_vue와 같은 주제를 React로 작성합니다.
 | study8 | 컴포넌트 간 접근 | Context(`createContext`, `useContext`, `contextType`), `ref` + `useImperativeHandle`(부모 → 자식), `$parent` 없음 |
 | study9 | children과 render props | `children`(기본 슬롯), `??` 기본값, 화면 조각 props(이름 있는 슬롯), render props(범위 슬롯) |
 | study10 | 라우터 기초 | 중첩 라우트 + `<Outlet />`, `Link`(절대 / 상대 경로), `useParams`, `useLocation`, `useNavigate`, 클래스형은 함수형으로 감싸기 |
+| study11 | 라우터 응용 (함수형만) | `useSearchParams`, 가드 컴포넌트(`RequireAuth` + `<Navigate>`), `<Outlet context>`, location `state`, 파라미터 직접 검사, 404(`*`) |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 
 - `Class_Default.tsx` : 클래스형 컴포넌트 (`Component` 상속, `render()`, `this.state`, `this.setState`)
 - `Function_Default.tsx` : 함수형 컴포넌트 (`useState` 등 Hooks)
+
+- study11부터는 함수형 컴포넌트만 작성했습니다. React Router와 zustand가 Hook 기반이라, 클래스형은 study10에서 함수형으로 감싸는 방법만 보여 줍니다.
 
 ## 기술 스택
 
