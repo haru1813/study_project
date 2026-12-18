@@ -12,6 +12,8 @@ function Study() {
       <Link to="/study4">스터디 4</Link>
       <br />
       <Link to="/study5">스터디 5</Link>
+      <br />
+      <Link to="/study6">스터디 6</Link>
     </>
   )
 }
