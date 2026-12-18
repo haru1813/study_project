@@ -21,5 +21,7 @@
     <RouterLink to="/study10" class="link">스터디 10</RouterLink>
     <br/>
     <RouterLink to="/study11" class="link">스터디 11</RouterLink>
+    <br/>
+    <RouterLink to="/study12" class="link">스터디 12</RouterLink>
 </template>
 <style scoped></style>

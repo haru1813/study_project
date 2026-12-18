@@ -117,6 +117,10 @@ const router = createRouter({
         },
       ],
     },
+    {
+      path: '/study12',
+      component: () => import('../study/study12/Study12.vue'),
+    },
     // 404: 위에서 아무것도 안 맞으면 (항상 맨 마지막)
     {
       path: '/:pathMatch(.*)*',
