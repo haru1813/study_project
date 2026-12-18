@@ -26,6 +26,7 @@ study_project
 | study8 | 컴포넌트 간 접근 | `provide` / `inject`, `ref` + `defineExpose`(부모 → 자식), `$parent`(자식 → 부모, 비권장) |
 | study9 | 슬롯 | 기본 슬롯, 슬롯 기본값, 이름 있는 슬롯(`#이름`), 범위 슬롯 |
 | study10 | 라우터 기초 | 경로 파라미터(`:id`), 중첩 라우트(`children`), `RouterLink`(문자열 / 이름), `$route` / `$router`(`useRoute`, `useRouter`) |
+| study11 | 라우터 응용 | 쿼리스트링(`query`), 네비게이션 가드(`beforeEach` + `meta`, `beforeRouteLeave` / `onBeforeRouteLeave`), 정규식 파라미터(`:id(\\d+)`), 404(`/:pathMatch(.*)*`) |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 
