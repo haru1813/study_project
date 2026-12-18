@@ -8,6 +8,7 @@ import Study5 from './study/study5/Study5'
 import Study6 from './study/study6/Study6'
 import Study7 from './study/study7/Study7'
 import Study8 from './study/study8/Study8'
+import Study9 from './study/study9/Study9'
 
 function App() {
   return (
@@ -21,4 +22,5 @@ function App() {
       <Route path="/study6" element={<Study6 />} />
       <Route path="/study7" element={<Study7 />} />
       <Route path="/study8" element={<Study8 />} />
->
+      <Route path="/study9" element={<Study9 />} />
+)
