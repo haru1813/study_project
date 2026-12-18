@@ -11,7 +11,7 @@ study_project
 │  ├─ study_vue        단원별 예제 (옵션 API / 컴포지션 API 두 버전)
 │  └─ practice_vue     직접 따라 쳐 보는 연습용 프로젝트
 └─ react
-   ├─ study_react      단원별 예제 (Vue 단원과 같은 주제를 React로)
+   ├─ study_react      단원별 예제 (클래스형 / 함수형 컴포넌트 두 버전)
    └─ practice_react   직접 따라 쳐 보는 연습용 프로젝트
 ```
 
@@ -39,11 +39,16 @@ study_project
 
 ## study_react 단원
 
-study_vue와 같은 주제를 React 함수형 컴포넌트로 작성합니다.
+study_vue와 같은 주제를 React로 작성합니다.
 
 | 단원 | 주제 | 내용 |
 |---|---|---|
 | study1 | JSX | `{ }` 보간, `dangerouslySetInnerHTML`, `className`, `&&` / 삼항 조건부 렌더링, `style`로 숨기기, `map` + `key`, Fragment |
+
+각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
+
+- `Class_Default.tsx` : 클래스형 컴포넌트 (`Component` 상속, `render()`, `this.state`, `this.setState`)
+- `Function_Default.tsx` : 함수형 컴포넌트 (`useState` 등 Hooks)
 
 ## 기술 스택
 
