@@ -54,6 +54,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 | study9 | children과 render props | `children`(기본 슬롯), `??` 기본값, 화면 조각 props(이름 있는 슬롯), render props(범위 슬롯) |
 | study10 | 라우터 기초 | 중첩 라우트 + `<Outlet />`, `Link`(절대 / 상대 경로), `useParams`, `useLocation`, `useNavigate`, 클래스형은 함수형으로 감싸기 |
 | study11 | 라우터 응용 (함수형만) | `useSearchParams`, 가드 컴포넌트(`RequireAuth` + `<Navigate>`), `<Outlet context>`, location `state`, 파라미터 직접 검사, 404(`*`) |
+| study12 | 전역 상태 (zustand, 함수형만) | `create` + `set`(불변성), selector, getters 대신 계산, Provider 없이 공유 |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 
@@ -66,7 +67,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 
 - Vue 3, TypeScript, Vite
 - Vue Router, Pinia
-- React 19, React Router
+- React 19, React Router, zustand
 
 ## 실행 방법
 

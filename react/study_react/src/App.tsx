@@ -20,6 +20,7 @@ import Study11MyPage from './study/study11/Function_MyPage'
 import Study11Item from './study/study11/Function_Item'
 import RequireAuth from './study/study11/RequireAuth'
 import NotFound from './study/study11/NotFound'
+import Study12 from './study/study12/Function_Default'
 
 function App() {
   return (
@@ -58,6 +59,7 @@ function App() {
         />
         <Route path="item/:id" element={<Study11Item />} />
       </Route>
+      <Route path="/study12" element={<Study12 />} />
       {/* 404: * 는 아무것도 안 맞을 때 (순서와 상관없이 가장 마지막에 고려된다) */}
       <Route path="*" element={<NotFound />} />
     </Routes>
