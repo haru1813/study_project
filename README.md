@@ -7,9 +7,12 @@
 
 ```
 study_project
-└─ vue
-   ├─ study_vue      단원별 예제 (옵션 API / 컴포지션 API 두 버전)
-   └─ practice_vue   직접 따라 쳐 보는 연습용 프로젝트
+├─ vue
+│  ├─ study_vue        단원별 예제 (옵션 API / 컴포지션 API 두 버전)
+│  └─ practice_vue     직접 따라 쳐 보는 연습용 프로젝트
+└─ react
+   ├─ study_react      단원별 예제 (Vue 단원과 같은 주제를 React로)
+   └─ practice_react   직접 따라 쳐 보는 연습용 프로젝트
 ```
 
 ## study_vue 단원
@@ -34,10 +37,19 @@ study_project
 - `Options_Default.vue` : 옵션 API (`data`, `methods`, `computed`, `watch`)
 - `Composition_Default.vue` : 컴포지션 API (`<script setup>`, `ref`, `computed`, `watch`)
 
+## study_react 단원
+
+study_vue와 같은 주제를 React 함수형 컴포넌트로 작성합니다.
+
+| 단원 | 주제 | 내용 |
+|---|---|---|
+| study1 | JSX | `{ }` 보간, `dangerouslySetInnerHTML`, `className`, `&&` / 삼항 조건부 렌더링, `style`로 숨기기, `map` + `key`, Fragment |
+
 ## 기술 스택
 
 - Vue 3, TypeScript, Vite
 - Vue Router, Pinia
+- React 19, React Router
 
 ## 실행 방법
 
@@ -50,3 +62,4 @@ npm run dev
 ```
 
 브라우저에서 `http://localhost:5173` 에 접속하면 단원 목록이 나옵니다.
+React는 `react/study_react` 폴더에서 같은 명령어로 실행합니다.
