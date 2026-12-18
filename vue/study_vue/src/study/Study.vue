@@ -9,5 +9,7 @@
     <RouterLink to="/study4" class="link">스터디 4</RouterLink>
     <br/>
     <RouterLink to="/study5" class="link">스터디 5</RouterLink>
+    <br/>
+    <RouterLink to="/study6" class="link">스터디 6</RouterLink>
 </template>
 <style scoped></style>
