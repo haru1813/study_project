@@ -35,6 +35,10 @@ const router = createRouter({
       path: '/study7',
       component: () => import('../study/study7/Study7.vue'),
     },
+    {
+      path: '/study8',
+      component: () => import('../study/study8/Study8.vue'),
+    },
   ],
 })
 
