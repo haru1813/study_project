@@ -52,6 +52,7 @@ study_vue와 같은 주제를 React로 작성합니다.
 | study7 | props와 콜백 props | props(구조분해 기본값, `defaultProps`, `{...user}`), 자식 → 부모는 함수를 props로 (`onIncrease`) |
 | study8 | 컴포넌트 간 접근 | Context(`createContext`, `useContext`, `contextType`), `ref` + `useImperativeHandle`(부모 → 자식), `$parent` 없음 |
 | study9 | children과 render props | `children`(기본 슬롯), `??` 기본값, 화면 조각 props(이름 있는 슬롯), render props(범위 슬롯) |
+| study10 | 라우터 기초 | 중첩 라우트 + `<Outlet />`, `Link`(절대 / 상대 경로), `useParams`, `useLocation`, `useNavigate`, 클래스형은 함수형으로 감싸기 |
 
 각 단원 폴더에는 같은 예제를 두 방식으로 작성했습니다.
 

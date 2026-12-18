@@ -9,6 +9,11 @@ import Study6 from './study/study6/Study6'
 import Study7 from './study/study7/Study7'
 import Study8 from './study/study8/Study8'
 import Study9 from './study/study9/Study9'
+import Study10 from './study/study10/Study10'
+import Study10Class from './study/study10/Class_Default'
+import Study10ClassUser from './study/study10/Class_User'
+import Study10Function from './study/study10/Function_Default'
+import Study10FunctionUser from './study/study10/Function_User'
 
 function App() {
   return (
@@ -23,4 +28,15 @@ function App() {
       <Route path="/study7" element={<Study7 />} />
       <Route path="/study8" element={<Study8 />} />
       <Route path="/study9" element={<Study9 />} />
+      {/* 중첩 라우트: Route 안에 Route → 부모 화면의 <Outlet />에 그려진다 */}
+      <Route path="/study10" element={<Study10 />}>
+        {/* 앞에 / 없음 → /study10/class */}
+        <Route path="class" element={<Study10Class />}>
+          {/* :id = 경로 파라미터 */}
+          <Route path="user/:id" element={<Study10ClassUser />} />
+        </Route>
+        <Route path="function" element={<Study10Function />}>
+          <Route path="user/:id" element={<Study10FunctionUser />} />
+        </Route>
+      </Route>
 )
